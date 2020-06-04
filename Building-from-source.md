@@ -27,7 +27,7 @@ Example:
 
 ```
 export ANDROID_SDK=/Users/your_unix_name/android-sdk-macosx
-export ANDROID_NDK=/Users/your_unix_name/android-ndk/android-ndk-r17c
+export ANDROID_NDK=/Users/your_unix_name/android-ndk/android-ndk-r19c
 ```
 
 **Step 2:** Create a `local.properties` file in the `android` directory of your react-native app with the following contents:
@@ -36,15 +36,15 @@ Example:
 
 ```
 sdk.dir=/Users/your_unix_name/android-sdk-macosx
-ndk.dir=/Users/your_unix_name/android-ndk/android-ndk-r17c
+ndk.dir=/Users/your_unix_name/android-ndk/android-ndk-r19c
 ```
 
 #### Download links for Android NDK
 
-1. Mac OS (64-bit) - http://dl.google.com/android/repository/android-ndk-r17c-darwin-x86_64.zip
-2. Linux (64-bit) - http://dl.google.com/android/repository/android-ndk-r17c-linux-x86_64.zip
-3. Windows (64-bit) - http://dl.google.com/android/repository/android-ndk-r17c-windows-x86_64.zip
-4. Windows (32-bit) - http://dl.google.com/android/repository/android-ndk-r17c-windows-x86.zip
+1. Mac OS (64-bit) - https://dl.google.com/android/repository/android-ndk-r19c-darwin-x86_64.zip
+2. Linux (64-bit) - https://dl.google.com/android/repository/android-ndk-r19c-linux-x86_64.zip
+3. Windows (64-bit) - https://dl.google.com/android/repository/android-ndk-r19c-windows-x86_64.zip
+4. Windows (32-bit) - https://dl.google.com/android/repository/android-ndk-r19c-windows-x86.zip
 
 You can find further instructions on the [official page](https://developer.android.com/ndk/index.html).
 
