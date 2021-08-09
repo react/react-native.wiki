@@ -81,11 +81,26 @@ Add `gradle-download-task` as dependency in `android/build.gradle`:
 Add the `:ReactAndroid` project in `android/settings.gradle`:
 
 ```gradle
-...
-include ':ReactAndroid'
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenLocal()
+        google()
+    }
+}
 
+...
+
+include ':ReactAndroid'
 project(':ReactAndroid').projectDir = new File(
     rootProject.projectDir, '../node_modules/react-native/ReactAndroid')
+
+// Includes codegen and its plugin into Gradle project. Required by `:ReactAndroid` project configuration.
+include ':packages:react-native-codegen:android'
+project(':packages:react-native-codegen:android').projectDir = new File(rootProject.projectDir, 
+'../node_modules/react-native/packages/react-native-codegen/android')
+includeBuild('../node_modules/react-native/packages/react-native-codegen/android')
+
 ...
 ```
 
