@@ -47,6 +47,7 @@ ndk.dir=/Users/your_unix_name/android-ndk/android-ndk-r20b
 4. Windows (32-bit) - https://dl.google.com/android/repository/android-ndk-r20b-windows-x86.zip
 
 You can find further instructions on the [official page](https://developer.android.com/ndk/index.html).
+Or follow instructions to [download appropriate NDK from SDK manager](https://developer.android.com/studio/projects/install-ndk#specific-version).
 
 ### Building the source
 
