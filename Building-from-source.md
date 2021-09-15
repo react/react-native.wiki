@@ -56,7 +56,7 @@ Or follow instructions to [download appropriate NDK from SDK manager](https://de
 First, you need to install `react-native` from your fork. For example, to install the master branch from the official repo, run the following:
 
 ```sh
-npm install --save github:facebook/react-native#master
+npm install --save github:facebook/react-native#main
 ```
 
 Alternatively, you can clone the repo to your `node_modules` directory and run `npm install` inside the cloned repo.
