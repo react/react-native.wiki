@@ -96,11 +96,8 @@ include ':ReactAndroid'
 project(':ReactAndroid').projectDir = new File(
     rootProject.projectDir, '../node_modules/react-native/ReactAndroid')
 
-// Includes codegen and its plugin into Gradle project. Required by `:ReactAndroid` project configuration.
-include ':packages:react-native-codegen:android'
-project(':packages:react-native-codegen:android').projectDir = new File(rootProject.projectDir, 
-'../node_modules/react-native/packages/react-native-codegen/android')
-includeBuild('../node_modules/react-native/packages/react-native-codegen/android')
+// Includes React Native Gradle Plugin into Gradle project. Required by `:ReactAndroid` project configuration.
+includeBuild('../node_modules/react-native/packages/react-native-gradle-plugin')
 
 ...
 ```
