@@ -49,12 +49,13 @@ Or follow instructions to [download appropriate NDK from SDK manager](https://de
 
 ### Building the source
 
-#### 1. Installing the fork
+#### 1. Installing from the fork
 
-First, you need to install `react-native` from your fork. For example, to install the master branch from the official repo, run the following:
+First, you need to clone `react-native` from the repo you want to use locally inside the `node_modules` folder. For example, if you wish to build against `main` of this repo:
 
 ```sh
-npm install --save github:facebook/react-native#main
+mkdir node_modules
+git clone git@github.com:facebook/react-native.git node_modules/react-native
 ```
 
 Alternatively, you can clone the repo to your `node_modules` directory and run `npm install` inside the cloned repo.
