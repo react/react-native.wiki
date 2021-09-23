@@ -8,10 +8,8 @@ Assuming you have the Android SDK installed, run `android` to open the Android S
 
 Make sure you have the following installed:
 
-1. Android SDK version 29 (compileSdkVersion in [`build.gradle`](https://github.com/facebook/react-native/blob/master/ReactAndroid/build.gradle))
-2. SDK build tools version 29.0.2 (buildToolsVersion in [`build.gradle`](https://github.com/facebook/react-native/blob/master/ReactAndroid/build.gradle))
-3. Android Support Repository >= 29 (for Android Support Library)
-4. Android NDK 20b (NDK_VERSION in [`Dockerfile`](https://github.com/react-native-community/docker-android/blob/master/Dockerfile#L12), download links and installation instructions below)
+1. Android SDK version 30 (compileSdkVersion in [`build.gradle`](https://github.com/facebook/react-native/blob/master/ReactAndroid/build.gradle))
+2. Android NDK 21.4.7075529 (From in [`gradle.properties`](https://github.com/facebook/react-native/blob/b1120c6a6513ec24568abc6bbe60dd57ef1dec96/gradle.properties#L7), download links and installation instructions below)
 
 #### [Point Gradle to your Android SDK](#gradle-android-sdk):
 
