@@ -16,12 +16,19 @@
 - [How to Write Tests](Tests#writing-tests)
 - [Continuous Testing](Tests#continuous-testing)
 
+**Releases**
+- [Process](Release-Process)
+- [Testing](Release-Testing)
+- [How to Generate a Changelog](Release-Changelog)
+- [How to Update Upgrade Helper](Updating-upgrade-helper)
+- [FAQ](Release-FAQ)
+- [Dependencies](Release-Dependencies)
+
 **More Resources**
 - [Contributor Guide](https://github.com/facebook/react-native/blob/master/CONTRIBUTING.md) ↗
 - [Code of Conduct](https://code.fb.com/codeofconduct/) ↗
 - [Contributor License Agreement](Contributor-License-Agreement)
 - [Discussions and Proposals](https://github.com/react-native-community/discussions-and-proposals) ↗
-- [Release Coordination](https://github.com/react-native-community/react-native-releases) ↗
 - [Bots Reference](Bots)
 
 **Documentation**
