@@ -6,7 +6,7 @@ The following will describe the steps shown in the diagram.
 
 - Write access to [react-native](https://github.com/facebook/react-native) repo
 - Write access for `react-native-community/releases` (this repo) to label, update issues.
-- If testing, follow [pre-requisites for testing](./release-testing.md)
+- If testing, follow [pre-requisites for testing](Release-Testing)
 
 ## Steps
 
