@@ -1,8 +1,6 @@
-# Release Process
-
 <img src="https://user-images.githubusercontent.com/1309636/133506025-a7207428-af90-41e9-9c35-079fbe3b1d6f.png" width="600"/>
 
-We will be using this process and describing the **actions** (1, 2, ...) and **triggers** (a, b, ...).
+The following will describe the steps shown in the diagram. 
 
 ## Pre-requisites
 
@@ -10,11 +8,7 @@ We will be using this process and describing the **actions** (1, 2, ...) and **t
 - Write access for `react-native-community/releases` (this repo) to label, update issues.
 - If testing, follow [pre-requisites for testing](./release-testing.md)
 
-## Actions and Triggers
-
-#### → a
-
-- Once previous release has reached stable.
+## Steps
 
 ### 1. Branch cut
 
