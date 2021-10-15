@@ -16,7 +16,7 @@
 - [How to Write Tests](Tests#writing-tests)
 - [Continuous Testing](Tests#continuous-testing)
 
-**Releases**
+[**Releases**](Releases)
 - [Process](Release-Process)
 - [Testing](Release-Testing)
 - [How to Generate a Changelog](Release-Changelog)
