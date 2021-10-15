@@ -1,0 +1,6 @@
+- [Process](Release-Process)
+- [Testing](Release-Testing)
+- [How to Generate a Changelog](Release-Changelog)
+- [How to Update Upgrade Helper](Updating-upgrade-helper)
+- [FAQ](Release-FAQ)
+- [Dependencies](Release-Dependencies)
