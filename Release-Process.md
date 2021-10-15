@@ -1,11 +1,11 @@
-[release-testing]: https://github.com/facebook/react-native/wiki/Release-Testing
-[react-native-repo]: https://github.com/facebook/react-native
-[rnc-repo]: https://github.com/react-native-community/releases
-[rn-diff-purge-repo]: https://github.com/react-native-community/rn-diff-purge
 [changelog-wiki]: https://github.com/facebook/react-native/wiki/Release-Changelog
 [dependencies-wiki]: https://github.com/facebook/react-native/wiki/Release-Dependencies
 [faq-wiki]: https://github.com/facebook/react-native/wiki/Release-FAQ
+[react-native-repo]: https://github.com/facebook/react-native
 [release-blocker-form]: https://github.com/facebook/react-native/issues/new?assignees=&labels=Needs%3A+Triage+%3Amag%3A%2Cpre-release&template=release_blocker_form.yml
+[release-testing]: https://github.com/facebook/react-native/wiki/Release-Testing
+[rnc-repo]: https://github.com/react-native-community/releases
+[rn-diff-purge-repo]: https://github.com/react-native-community/rn-diff-purge
 [upgrade-helper-wiki]: https://github.com/facebook/react-native/wiki/Updating-upgrade-helper
 
 <img src="https://user-images.githubusercontent.com/1309636/133506025-a7207428-af90-41e9-9c35-079fbe3b1d6f.png" width="600"/>
