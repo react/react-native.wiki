@@ -2,13 +2,12 @@
 
 - Have clone of `react-native` repo and be on the release candidate branch.
   ```bash
-  # if you haven't already done so
+  # Checkout relevant branch
+  react-native$ git checkout 0.66-stable
   react-native$ yarn install
 
   # I needed a .watchmanconfig because `npm start` would fail without it.
   react-native$ echo '{}' > .watchmanconfig
-
-  react-native$ git checkout 0.66-stable
   ```
 - Have Android and iOS development environment set-up. Follow instuctions for macOS/iOS and macOS/Android from [React Native docs](https://reactnative.dev/docs/environment-setup)
   - Android
