@@ -43,6 +43,7 @@
     rm react-native-*.tgz
     ./gradlew clean
     ./gradlew cleanBuildCache
+    rm -rf ./ReactAndroid/build/
     rm -rf node_modules
     rm -rf /tmp/RNTestProject
     pushd packages/rn-tester
