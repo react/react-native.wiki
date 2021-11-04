@@ -12,10 +12,7 @@
 - Have Android and iOS development environment set-up. Follow instuctions for macOS/iOS and macOS/Android from [React Native docs](https://reactnative.dev/docs/environment-setup)
   - Android
     - Android emulator or device set up
-    - Correct Android NDK. You can find out which version to use by looking in the [CI Android image dockerfile](https://github.com/react-native-community/docker-android/blob/master/Dockerfile#L12). Currently, it's NDK 21, which can be downloaded via Android Studio by following [this guide](https://developer.android.com/studio/projects/install-ndk#specific-version). After downloading/installing it, it will be placed at a path similar to `~/Library/Android/sdk/ndk/21.4.7075529`, then add the following environment setup:
-    ```bash
-    export ANDROID_NDK=$HOME/Library/Android/sdk/ndk/21.4.7075529
-    ```
+    - ~~Correct Android NDK~~. Gradle should now install [the appropriate ndk](https://github.com/facebook/react-native/blob/2f8e52b52a40fb7f72c45a24e60895156946c8ba/template/android/build.gradle#L9).
     - In case you are on macos Catalina (or higher), you might also need to run `sudo xattr -r -d com.apple.quarantine /path/to/ndk` to avoid the e2e script to fail. That said, this should not happen anymore since from NDK 21 and higher the Android team started signing the NDK.\*
   - iOS
     - Xcode
