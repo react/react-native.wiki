@@ -58,8 +58,6 @@ mkdir node_modules
 git clone git@github.com:facebook/react-native.git node_modules/react-native
 ```
 
-Alternatively, you can clone the repo to your `node_modules` directory and run `npm install` inside the cloned repo.
-
 #### 2. Adding gradle dependencies
 
 Add `gradle-download-task` as dependency in `android/build.gradle`:
