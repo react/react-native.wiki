@@ -12,7 +12,7 @@
 - Have Android and iOS development environment set-up. Follow instuctions for macOS/iOS and macOS/Android from [React Native docs](https://reactnative.dev/docs/environment-setup)
   - Android
     - Android emulator or device set up
-    - ~~Correct Android NDK~~. Gradle should now install [the appropriate ndk](https://github.com/facebook/react-native/blob/2f8e52b52a40fb7f72c45a24e60895156946c8ba/template/android/build.gradle#L9).
+    - Gradle should now install [the appropriate ndk](https://github.com/facebook/react-native/blob/31b64c2615f8af547b68aa6ccaaa244b9c5d3932/template/android/build.gradle#L9). Verify that you have in your path the `ANDROID_NDK` variable, pointing to it.
     - In case you are on macos Catalina (or higher), you might also need to run `sudo xattr -r -d com.apple.quarantine /path/to/ndk` to avoid the e2e script to fail. That said, this should not happen anymore since from NDK 21 and higher the Android team started signing the NDK.\*
   - iOS
     - Xcode
@@ -51,6 +51,8 @@
     xcodebuild -workspace RNTesterPods.xcworkspace -scheme RNTester clean
     popd
    ```
+*In case the clean up steps above are not enough, consider doing a full reset of the repo via `git clean -xfd`.*
+
 3. Install dependencies
    ```bash
     yarn install
