@@ -29,6 +29,12 @@ We have a dedicated [release discussions repo](https://github.com/reactwg/react-
 * For a new release version, we track the status of each new release candidate patch with any ongoing blocking issues and checklist of work. [Example of releasing 0.67](https://github.com/reactwg/react-native-releases/discussions/1)
 * For patches, a discussion is opened asking whether there are picks that qualify to run a patch (see qualifying picks). People can comment and share any picks from main and the release captain will run a patch when necessary and subsequently open a new discussion for the next patch version.  Example of [discussion for 0.66.4](https://github.com/reactwg/react-native-releases/discussions/6), once it was released, the discussion is locked and a discussion for 0.66.5 is opened.
 
+### What if I find a release blocker that needs escalation?
+* Is there an existing release blocking issue? 
+    * If no, create a release blocking issue via this form (https://github.com/facebook/react-native/issues/new?assignees=&labels=Needs%3A+Triage+%3Amag%3A%2CType%3A+Upgrade+Issue&template=upgrade-regression-form.yml)
+* Once you have a release blocking issue, share the issue with the [relevant release discussion](https://github.com/reactwg/react-native-releases/discussions)
+
+
 
 
 
