@@ -17,6 +17,7 @@
 - [Continuous Testing](Tests#continuous-testing)
 
 [**Releases**](Releases)
+- [Schedule](Release-Schedule)
 - [Process](Release-Process)
 - [Release Roles and Responsibilities](Release-Roles-and-Responsibilities)
 - [Testing](Release-Testing)
