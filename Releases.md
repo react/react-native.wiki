@@ -13,7 +13,7 @@ Find the current status of the latest React Native release in its dedicated disc
 
 ## What this wiki covers
 - [Process](Release-Process)
-- [Roles](Release-Roles)
+- [Roles and Responsibilities](Release-Roles-and-Responsibilities)
 - [Testing](Release-Testing)
 - [How to Generate a Changelog](Release-Changelog)
 - [How to Update Upgrade Helper](Updating-upgrade-helper)
