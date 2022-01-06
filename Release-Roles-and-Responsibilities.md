@@ -1,5 +1,3 @@
-# Release roles & responsibilities
-
 Here we set guidelines to apply the “dividi et impera” approach to React Native releases as it is an involved process and we need to clarify the work to allow for easier rotations of folks in various positions.
 
 The roles should be imagined as “concentric”, with #1 in the centre: this means that anything in role #3 can be done by #2 or #1, and anything on role #2 can be done by #1. But the goal is precisely that #1 doesn’t have to do everything - to do so the suggestion is to at least always have a person per each role in each release.
@@ -68,7 +66,7 @@ The roles should be imagined as “concentric”, with #1 in the centre: this me
     * merge cherry-picks (as agreed with main releaser)
     * creating the changelog & release entry in GH
     * trigger the rn-diff-purge script to update upgrade-helper (this should be automated for 0.68 onwards)
-* Help release testing via local E2E script
+* Help release testing via [local E2E script](https://github.com/facebook/react-native/blob/main/scripts/test-manual-e2e.sh)
 * Deprecate older releases on npm
 
 Who can fill it
@@ -80,7 +78,7 @@ Who can fill it
 ### Responsibilities
 
 * Helps surface release issues either on stable or release candidate by:
-   * Triaging release issues in the react-native repo
+   * Triaging [release issues in the react-native repo](https://github.com/facebook/react-native/labels?q=release)
    * Testing out release candidates against their workflow
 * Contributes to CI in the OSS repo to improve the testing infrastructure
 * Optionally participates to weekly RN releases syncs
