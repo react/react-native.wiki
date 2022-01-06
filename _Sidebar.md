@@ -18,6 +18,7 @@
 
 [**Releases**](Releases)
 - [Process](Release-Process)
+- [Release Roles and Responsibilities](Release-Roles-and-Responsibilities)
 - [Testing](Release-Testing)
 - [How to Generate a Changelog](Release-Changelog)
 - [How to Update Upgrade Helper](Updating-upgrade-helper)
