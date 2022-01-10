@@ -69,7 +69,7 @@ The roles should be imagined as “concentric”, with #1 in the centre: this me
 * Help release testing via [local E2E script](https://github.com/facebook/react-native/blob/main/scripts/test-manual-e2e.sh)
 * Deprecate older releases on npm
 
-Who can fill it
+### Who can fill it
 
 * This role can be filled by anyone with write access to the necessary repos (react-native)
 
