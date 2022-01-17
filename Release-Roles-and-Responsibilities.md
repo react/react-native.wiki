@@ -96,12 +96,13 @@ No strict coupling with any specific release - active supports and testers will 
 - Helps surface release issues either on stable or release candidate by triaging [release issues in the react-native repo](https://github.com/facebook/react-native/labels?q=release)
 - Contributes to CI in the OSS repo to improve the testing infrastructure
 - Help release testing via [local E2E script](https://github.com/facebook/react-native/wiki/Release-Testing)
+- Communicates with the other roles via the #supporters-feed & #testers-feedback channels
 
 ### Release Tester Responsibilities
 
 - Helps surface release issues either on stable or release candidate by them testing out against their production apps and workflows
 - Points out relevant commits to add to a specific release
-- Communicates with the other roles via the #releases-feedback channel
+- Communicates with the other roles via the #supporters-feed & #testers-feedback channels
 
 ### Who can fill it
 
