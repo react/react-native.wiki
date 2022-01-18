@@ -8,6 +8,23 @@ From the readme of [its dedicated repo](https://github.com/react-native-communit
 
 The upgrade helper webapp relies on [rn-diff-purge](https://github.com/react-native-community/rn-diff-purge) having the diff for the versions of RN released.
 
+## Instructions to update
+
+### For release versions >= 0.68
+* The Github action will be triggered by the [pCircleCI job that pushes the release link](https://github.com/facebook/react-native/blob/main/.circleci/config.yml#L822)
+
+### For release versions < 0.68
+> You must have access to the rn-diff-purge repo to do either of these approaches:
+#### Trigger Github action via CURL
+```bash
+# Update the "version" with your version and provide your PAT 
+curl -X POST -H "Accept: application/vnd.github.v3+json" \
+   https://api.github.com/repos/react-native-community/rn-diff-purge/dispatches \
+   -d '{"event_type":"publish", "client_payload": {"version": "0.67.0"}}' \
+   -H "authorization: Bearer <PAT>"
+```
+
+#### Manual instructions
 To generate the diff for a new version, there are essentially just 3 steps needed:
 
 - git clone the rn-diff-purge repo
