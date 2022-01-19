@@ -172,6 +172,7 @@ $ git cherry-pick <commit>
 - You have some pick requests that qualify for a patch release and people have agreed it’s good to release a patch
 
 ### 1. Cherry-pick commits and run `bump-oss-version` script
+
     ```bash
     # Be on relevant release branch
     # update the stable branch with tags
@@ -181,6 +182,7 @@ $ git cherry-pick <commit>
     $ git cherry-pick <commit>
     
     # once done picking, run the script to release
+    # You most likely want this release marked as "latest"
     ./scripts/bump-oss-version.js
     
     ```
