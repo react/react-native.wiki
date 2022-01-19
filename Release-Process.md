@@ -4,6 +4,7 @@ This document goes over steps to run different types of React Native release upd
 - [Patch release candidate](#release-release-candidate-patch)
 - [Patch Stable](#release-stable-patch)
 - [Promote release candidate to stable](#releasing-stable-0minor0)
+- [Troubleshooting](#troubleshooting)
 
 # Releasing a new minor release candidate
 ### Prerequisites
