@@ -1,5 +1,10 @@
 This document goes over steps to run different types of React Native release updates. It is intended audience is for those in relevant release roles.
 
+- [Cut a new release candidate](#releasing-a-new-minor-release-candidate)
+- [Patch release candidate](#release-release-candidate-patch)
+- [Patch Stable](#release-stable-patch)
+- [Promote release candidate to stable](#releasing-stable-0minor0)
+
 # Releasing a new minor release candidate
 ### Prerequisites
 - Write access to `[react-native](https://github.com/facebook/react-native)` repo
