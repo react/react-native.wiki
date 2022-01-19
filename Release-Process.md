@@ -240,7 +240,8 @@ $ ./scripts/bump-oss-version.js
 ```
 
 ### 2. Update the Github releases
- - You can find out how many commits and contributors for a release by comparing the release branches
+ - You can find out how many commits and contributors for a release by making a PR and [comparing the release branches](https://github.com/facebook/react-native/compare/0.66-stable...0.67-stable).
+
 ```markdown
 <!-- Temlate for Github stable release -->
 0.66 stable is out!
