@@ -280,6 +280,10 @@ If the issue is a [major release issue](https://github.com/facebook/react-native
 ### 4. Close any outstanding patch posts for previous versions
 - Any patch posts for the previous stable are irrelevant now
 
+### 5. Communicate the new release
+- Ship the blog post, tweet about blog post
+- Ship the react-native-website changes if not done already
+
 # Troubleshooting
 
 ### Manually set npm tags
