@@ -84,7 +84,7 @@ See changes from this release in the [changelog PR](https://github.com/facebook/
 <img width="400" alt="Create a Github Release" src="https://user-images.githubusercontent.com/1309636/133348648-c33f82b8-b8d2-474a-a06e-35a1fb8d18de.png">
 
 ### 4. Create a tracking discussion post
-- Create a “Road to <YOUR_MINOR_VERSION”> discussion post in [`react-native-releases`]([https://github.com/reactwg/react-native-releases/discussions](https://github.com/reactwg/react-native-releases/discussions))
+- Create a “Road to <YOUR_MINOR_VERSION”> discussion post in [`react-native-releases`](https://github.com/reactwg/react-native-releases/discussions)
 
 ```markdown
 <!-- Template for a new minor release candidate -->
