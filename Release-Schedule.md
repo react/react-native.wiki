@@ -1,8 +1,8 @@
 
 _Note: These are estimated release dates to set a general structure of the cadence of releases_
-| Version  | Estimated Release Date   |
-| -------- | ------------------------ |
-| 0.67     | January 14, 2022         |  
+| Version  | Estimated Release Date   | Release Date |
+| -------- | ------------------------ |---------------
+| 0.67     | January 14, 2022         |  January 19, 2022
 | 0.68     | February 28, 2022        |
 | 0.69     | April 30, 2022           |
 | 0.70     | June 30, 2022            |
