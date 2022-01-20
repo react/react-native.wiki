@@ -238,7 +238,7 @@ $ git cherry-pick <commit>
 
 ---
 
-You can participate in the conversation on the status of this release at this discussion(TODO: your discussion link)
+You can participate in the conversation on the status of this release at this [discussion](TODO: your discussion link)
 
 ---
 
