@@ -136,7 +136,7 @@ The branch cut has happened.
 [upgrade-helper-wiki]: https://github.com/facebook/react-native/wiki/Updating-upgrade-helper
 ```
 
-### 5. Verify Upgrade-helper github action has fired 
+### 5. Verify Upgrade Helper github action has fired 
 - You should see a [new publish job complete here](https://github.com/react-native-community/rn-diff-purge/actions)
 - If not, check out the [wiki on how to update](https://github.com/facebook/react-native/wiki/Updating-upgrade-helper)
 
@@ -174,7 +174,8 @@ $ git cherry-pick <commit>
 
 ### 1. Cherry-pick commits and run `bump-oss-version` script
 
-    ```bash
+```bash
+
     # Be on relevant release branch
     # update the stable branch with tags
     $ git pull origin <release-branch> --tags
@@ -186,11 +187,17 @@ $ git cherry-pick <commit>
     # You most likely want this release marked as "latest"
     ./scripts/bump-oss-version.js
     
-    ```
+```
+
+### 2. Verify Upgrade helper is updated
+
+- You should see a [new publish job complete here](https://github.com/react-native-community/rn-diff-purge/actions)
+- If not, check out the [wiki on how to update](https://github.com/facebook/react-native/wiki/Updating-upgrade-helper)
+
+### 3. Create a new patch discussion post using template below
     
-### 2. Create a new patch discussion post using template below
-    
-    ```markdown
+```markdown
+
     <!-- Template for new patch --> 
     
     # Should we release 0.67.1? 
@@ -213,12 +220,33 @@ $ git cherry-pick <commit>
     
     #### Local commits to backport to main
     1.
-    ```
+```
     
-### 3. Update previous discussion post
+### 4. Update previous discussion post
 - label it `Released`
 - Update the title saying the patch has been released and link to new patch discussion
 - Lock the discussion
+
+### 5. Create Github Release
+
+- Use template for Github release
+
+```markdown
+<!-- Template for a stable patch --> 
+
+- TODO Enumerate picks ( you can run `npx @rnx-kit/rn-changelog-generator single -c <commit>` to generate markdown
+
+---
+
+You can participate in the conversation on the status of this release at this discussion(TODO: your discussion link)
+
+---
+
+To help you upgrade to this version, you can use the [upgrade helper](https://react-native-community.github.io/upgrade-helper/) ⚛️
+
+---
+You can find the whole changelog history in the [changelog.md file](https://github.com/facebook/react-native/blob/main/CHANGELOG.md).
+```
 
 # Releasing Stable (0.{minor}.0)
 
