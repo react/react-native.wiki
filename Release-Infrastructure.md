@@ -1,4 +1,4 @@
-## 01/24/22
+## Add `unless:` condition to any new workflow
 This is a brain dump of the infrastructure we use to release React-Native. 
 
 We use CircleCI workflows to publish our release to npm. Here are some brief points about that:
