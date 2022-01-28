@@ -9,6 +9,7 @@ This document goes over steps to run different types of React Native release upd
 # Releasing a new minor release candidate
 ### Prerequisites
 - Write access to `[react-native](https://github.com/facebook/react-native)` repo
+- Your CircleCI personal API token. See [here](https://circleci.com/docs/2.0/managing-api-tokens/#creating-a-personal-api-token) on how to set one
 - If testing, follow [pre-requisites for testing](https://github.com/facebook/react-native/wiki/Release-Testing)
 
 ### Creating 0.{minor}.0-rc.0
@@ -18,10 +19,11 @@ This document goes over steps to run different types of React Native release upd
     ```bash
     git checkout main
     git pull origin main
-    git checkout -b 0.42-stable
+    git checkout -b 0.68-stable
+    git push origin 0.68-stable
     
     # This will walk you through what version you are releasing 
-    ./scripts/bump-oss-version.js
+    ./scripts/bump-oss-version.js -v 0.68.0-rc.0 -t <YOUR_CIRCLE_CI_TOKEN>
     ```
 <img width="400" alt="CircleCI showing publish release" src="https://user-images.githubusercontent.com/1309636/150040711-cfbc2fe3-91eb-42b9-bd06-de2aa7fb94ea.png">
 
@@ -126,7 +128,7 @@ The branch cut has happened.
 - 
 
 [changelog-pr]: https://github.com/facebook/react-native/labels/%F0%9F%93%9D%20Changelog
-[curent-release]: https://github.com/facebook/react-native/releases
+[current-release]: https://github.com/facebook/react-native/releases
 [changelog-wiki]: https://github.com/facebook/react-native/wiki/Release-Changelog
 [dependencies-wiki]: https://github.com/facebook/react-native/wiki/Release-Dependencies
 [faq-wiki]: https://github.com/facebook/react-native/wiki/Release-FAQ
