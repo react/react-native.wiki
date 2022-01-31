@@ -38,20 +38,10 @@
 ## Steps
 
 1. Delete RNTester and RNTestProject from your Android emulator/ iOS simulator if leftover from previous test
-2. Remove any build artefacts
+2. Remove any temporary files
    ```bash
-    rm react-native-*.tgz
-    ./gradlew clean
-    ./gradlew cleanBuildCache
-    rm -rf ./ReactAndroid/build/
-    rm -rf node_modules
-    rm -rf /tmp/RNTestProject
-    pushd packages/rn-tester
-    rm -rf Pods
-    xcodebuild -workspace RNTesterPods.xcworkspace -scheme RNTester clean
-    popd
+    git clean -fdx
    ```
-*In case the clean up steps above are not enough, consider doing a full reset of the repo via `git clean -xfd`.*
 
 3. Install dependencies
    ```bash
