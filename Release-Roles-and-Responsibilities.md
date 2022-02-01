@@ -93,16 +93,20 @@ No strict coupling with any specific release - active supports and testers will 
 
 ### Release Supporter Responsibilities
 
-- Helps surface release issues either on stable or release candidate by triaging [release issues in the react-native repo](https://github.com/facebook/react-native/labels?q=release) -- note sometimes issues might not be tagged appropriately.
-- Contributes to CI in the OSS repo to [improve the testing infrastructure](https://github.com/facebook/react-native/projects/18)
-- Help release testing via [local E2E script](https://github.com/facebook/react-native/wiki/Release-Testing)
-- Communicates with the other roles via the #supporters-feed & #testers-feedback channels
+- Surface release issues either on stable or release candidate by triaging [release issues in the react-native repo](https://github.com/facebook/react-native/labels?q=release)
+  - Some issues might not be tagged appropriately, so keep an eye out on incoming issues and surface any
+- Watch the [release discussions repo](https://github.com/reactwg/react-native-releases/discussions)
+  - Help answer/debug/escalate issues
+- Work on any [release improvements](https://github.com/facebook/react-native/projects/18) or if you see something that can be improved; please add!
+- Help [test release candidates](https://github.com/facebook/react-native/wiki/Release-Testing) with your configuration or improve it
+- Engage/help out with discussion in the release related channels (#supporters-feed, #testers-feedback, #release-coordination) 
 
 ### Release Tester Responsibilities
-
+This role is about helping test release candidates against your production app/workflows
 - Helps surface release issues either on stable or release candidate by them testing out against their production apps and workflows
-- Points out relevant commits to add to a specific release
-- Communicates with the other roles via the #supporters-feed & #testers-feedback channels
+  - Perhaps integrate either the [npm `next` or `nightly` versions of react-native](https://www.npmjs.com/package/react-native) in your app's CI and raise any issues that might come up.
+- Support regression fixes if relevant
+- Engage/help out with discussion in the release related channels (#supporters-feed, #testers-feedback, #release-coordination) 
 
 ### Who can fill it
 
