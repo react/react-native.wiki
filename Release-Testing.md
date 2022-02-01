@@ -20,6 +20,8 @@
 
 ## Test Dimensions
 
+* covered by running `test-manual-e2e.sh` (See [issue](https://github.com/facebook/react-native/issues/33015) about supporting those "manual" cases)
+
 | Variant          | RNTester                 | Template App             |
 | ---------------- | ------------------------ | ------------------------ |
 | Android - JSC    | via `test-manual-e2e.sh` | via `test-manual-e2e.sh` |
@@ -27,13 +29,33 @@
 | iOS - JSC        | via `test-manual-e2e.sh` | via `test-manual-e2e.sh` |
 | iOS - Hermes     | via `test-manual-e2e.sh` | manual                   |
 
-**Test Checklist:**
 
-- [ ] Connect to debugger. Can attach a breakpoint and reload
-  - JSC - use web debugging
-  - Hermes - [use Flipper / Chrome devtools](https://reactnative.dev/docs/next/hermes#debugging-js-on-hermes-using-google-chromes-devtools)
-- [ ] Make a JS change and reload the app
-  - iOS/Android - double r
+## Test Checklist
+
+| Link to branch:              |                         |
+| ---------------------------- | :---------------------- |
+| **Project info**             |                         |
+| Name                         | <add me>                |
+| Starting RN version          | <add me, ex. RN 0.65.1> |
+| Hermes on iOS                | yes/no                  |
+| Hermes on Android            | yes/no                  |
+| **Tested - iOS**             |                         |
+| Fast Refresh                 | ✅/🚨/🙅‍♂️                 |
+| Debug/dev build on Simulator | ✅/🚨/🙅‍♂️                 |
+| Debug/dev build on Device    | ✅/🚨/🙅‍♂️                 |
+| Production build             | ✅/🚨/🙅‍♂️                 |
+| Chrome remote debugger       | ✅/🚨/🙅‍♂️                 |
+| Hermes debugger              | ✅/🚨/🙅‍♂️                 |
+| Flipper debugger             | ✅/🚨/🙅‍♂️                 |
+| **Tested - Android**         |                         |
+| Fast Refresh                 | ✅/🚨/🙅‍♂️                 |
+| Debug/dev build on Emulator  | ✅/🚨/🙅‍♂️                 |
+| Debug/dev build on Device    | ✅/🚨/🙅‍♂️                 |
+| Production build             | ✅/🚨/🙅‍♂️                 |
+| Chrome remote debugger       | ✅/🚨/🙅‍♂️                 |
+| Hermes debugger              | ✅/🚨/🙅‍♂️                 |
+| Flipper debugger             | ✅/🚨/🙅‍♂️                 |
+
 
 ## Steps
 
@@ -87,3 +109,7 @@ react-native$ ./scripts/test-manual-e2e.sh
   /tmp/RNTestProject/ios$ pod install
   /tmp/RNTestProject$ npx react-native run-ios
   ```
+
+# Other dimensions to consider:
+* Running your iOS project with `--release` configuration
+* Attempting to upload your app to TestFlight
