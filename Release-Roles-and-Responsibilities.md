@@ -93,7 +93,7 @@ No strict coupling with any specific release - active supports and testers will 
 
 ### Release Supporter Responsibilities
 
-- Helps surface release issues either on stable or release candidate by triaging [release issues in the react-native repo](https://github.com/facebook/react-native/labels?q=release)
+- Helps surface release issues either on stable or release candidate by triaging [release issues in the react-native repo](https://github.com/facebook/react-native/labels?q=release) -- note sometimes issues might not be tagged appropriately.
 - Contributes to CI in the OSS repo to [improve the testing infrastructure](https://github.com/facebook/react-native/projects/18)
 - Help release testing via [local E2E script](https://github.com/facebook/react-native/wiki/Release-Testing)
 - Communicates with the other roles via the #supporters-feed & #testers-feedback channels
