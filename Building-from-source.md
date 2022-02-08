@@ -60,18 +60,19 @@ git clone git@github.com:facebook/react-native.git node_modules/react-native
 
 #### 2. Adding gradle dependencies
 
-Add `gradle-download-task` as dependency in `android/build.gradle`:
+Update the `android/build.gradle` to make sure you're using AGP 7.x and add the highlighted lines. 
 
-```gradle
-...
+```diff
+buildscript {
+    // ...
     dependencies {
-        classpath 'com.android.tools.build:gradle:4.2.2'
-        classpath 'de.undercouch:gradle-download-task:4.0.0'
+        // Make sure that AGP is at least at version 7.x
+        classpath("com.android.tools.build:gradle:7.0.4")
 
-        // NOTE: Do not place your application dependencies here; they belong
-        // in the individual module build.gradle files
++       classpath("com.facebook.react:react-native-gradle-plugin")
++       classpath("de.undercouch:gradle-download-task:5.0.1")
     }
-...
+}
 ```
 
 #### 3. Adding the `:ReactAndroid` project
@@ -87,7 +88,7 @@ pluginManagement {
     }
 }
 
-...
+// ...
 
 include ':ReactAndroid'
 project(':ReactAndroid').projectDir = new File(
@@ -102,15 +103,13 @@ includeBuild('../node_modules/react-native/packages/react-native-gradle-plugin')
 Modify your `android/app/build.gradle` to use the `:ReactAndroid` project instead of the pre-compiled library, e.g. - replace `implementation 'com.facebook.react:react-native:+'` with `implementation project(':ReactAndroid')`:
 
 ```gradle
-...
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     implementation project(':ReactAndroid')
 
-    ...
+    // ...
 }
-...
 ```
 
 #### 4. Making 3rd-party modules use your fork
@@ -121,7 +120,7 @@ Modify your `android/build.gradle`, and add:
 
 ```gradle
 allprojects {
-    repositories { ... }
+    repositories { /* ... */ }
 
     configurations.all {
         resolutionStrategy {
