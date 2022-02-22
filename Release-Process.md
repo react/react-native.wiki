@@ -254,7 +254,8 @@ You can find the whole changelog history in the [changelog.md file](https://gith
 
 ### Pre-requisites
 
-- Have the blog post ready to submit as a PR for react-native-website
+- Have the blog post ready to merge as a PR for react-native-website
+- Have the PR ready to merge to bump the documentation to new stable for react-native-website
 - Changelog PR should be ready to merge
 
 
