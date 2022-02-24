@@ -15,7 +15,7 @@ The intent of this schedule is to enable maintainers of third-party libraries in
 | Mainline    |  An uncut version represented by the changes being merged to `main` branch	|
 | Future      | An unrealized version, on-deck after a pre-release gets promoted to stable.	|
 
-| Status      | What it means |
+| Deprecation Status      | What it means |
 | ----------- | ----------- |
 | Planned Deprecation      | A warning is issued that this API will be deprecated with relevant link		|
 | Deprecated      | A warning is issued that this API is deprecated and will be removed soon with relevant link|
@@ -30,3 +30,39 @@ The intent of this schedule is to enable maintainers of third-party libraries in
 3. Land your change to annotate the deprecated method and/or introduce a deprecation warning. Update the schedule from “Planned Deprecation” to “Deprecated”.		
 4. Wait for the next relevant public release.		
 5. Land your change to remove the deprecated method. Update the schedule from “Planned Removal” to “Removal”.		
+
+### Deprecation Protocols
+
+Different types of changes and languages warrant different deprecation mechanisms. Here is a non-comprehensive list of suggestions for how to deprecate APIs.
+
+#### General
+
+* Use “[Deprecated](https://github.com/react-native-community/releases/blob/master/scripts/changelog-generator.ts#L430-L432)” in the *Changelog:* section of your diff summary.
+* Update the React Native Website to document when an API is deprecated (or removed).
+    * Follow [these 3-5 “Getting Started“ steps](https://github.com/facebook/react-native-website#%EF%B8%8F-getting-started) to for the React Native Website.
+    * Find the existing documentation for the API being deprecated.
+    * Add a deprecation notice. For example (see example [Pull Request](https://github.com/facebook/react-native-website/pull/2578)):
+     ```markdown   
+        > **Deprecated.** Use the `remove()` method on the event subscription returned by[addEventListener()](#addeventlistener).
+     ```
+
+     ![image](https://user-images.githubusercontent.com/1309636/155489257-289dc133-2a9c-4bec-837d-dc4aeb46653e.png)
+    * Don’t forget to also update any example code that references the deprecated API.
+
+JavaScript
+
+* Add a console.warn explaining the deprecation (TODO example)
+* Add @deprecated to the docblock (TODO example).
+
+Java
+
+* TODO: Add @Deprecated 
+
+Objective-C
+
+* ???
+
+C++
+
+* ???
+
