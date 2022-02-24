@@ -1,0 +1,32 @@
+[deprecation-schedule]: https://docs.google.com/spreadsheets/d/1AtOTg_xfQOKgBWu6veCSXws19FDCHVtzfmm71XFYUHs/edit?usp=sharing
+
+## Looking for current deprecations? 
+See [React Native Deprecations Schedule][deprecation-schedule]
+
+The intent of this schedule is to enable maintainers of third-party libraries in the community to upgrade and publish new versions of their libraries before a subsequent React Native Public Release would break their library. Library maintainers should have at least one public release to migrate away from deprecated APIs.
+
+## Looking for how to deprecation process?
+
+### Definitions
+| Release Target      | Definition |
+| ----------- | ----------- |
+| Stable      | The current stable release. Tagged `latest` on npm registry                     |
+| Pre-release | The current release candidate. Tagged `next` on npm registry		        |
+| Mainline    |  An uncut version represented by the changes being merged to `main` branch	|
+| Future      | An unrealized version, on-deck after a pre-release gets promoted to stable.	|
+
+| Status      | What it means |
+| ----------- | ----------- |
+| Planned Deprecation      | A warning is issued that this API will be deprecated with relevant link		|
+| Deprecated      | A warning is issued that this API is deprecated and will be removed soon with relevant link|
+| Planned Removal      | An error is issued that this API is removed with relevant link	|
+| Removed      | Feature is removed from the release	|
+
+
+### How to rollout breaking change to React Native Public APIs
+1. Add your deprecation to the [schedule][deprecation-schedule].
+2. Document somewhere why the deprecation was made and steps for migrating off if it. You can either create a wiki page or if there is existing documentation, submit a PR to update for the relevant release. Link to it on the schedule under the `Change` column.
+2. Mark appropriate status (`“Planned Deprecation”`, `“Planned Removal”`, etc.) for the releases that you are targeting. In general, you should be marking the release target **Mainline** as `“Planned Deprecation”` and **Future** as `“Planned Removal”`.		
+3. Land your change to annotate the deprecated method and/or introduce a deprecation warning. Update the schedule from “Planned Deprecation” to “Deprecated”.		
+4. Wait for the next relevant public release.		
+5. Land your change to remove the deprecated method. Update the schedule from “Planned Removal” to “Removal”.		
