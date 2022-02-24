@@ -18,6 +18,7 @@
 
 [**Releases**](Releases)
 - [Schedule](Release-Schedule)
+- [Deprecation Schedule](Deprecations)
 - [Process](Release-Process)
 - [Release Roles and Responsibilities](Release-Roles-and-Responsibilities)
 - [Testing](Release-Testing)
