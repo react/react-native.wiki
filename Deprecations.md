@@ -5,7 +5,7 @@ See [React Native Deprecations Schedule][deprecation-schedule]
 
 The intent of this schedule is to enable maintainers of third-party libraries in the community to upgrade and publish new versions of their libraries before a subsequent React Native Public Release would break their library. Library maintainers should have at least one public release to migrate away from deprecated APIs.
 
-## Looking for how to deprecation process?
+## Looking for how to deprecate something?
 
 ### Definitions
 | Release Target      | Definition |
@@ -24,7 +24,7 @@ The intent of this schedule is to enable maintainers of third-party libraries in
 
 
 ### How to rollout breaking change to React Native Public APIs
-1. Add your deprecation to the [schedule][deprecation-schedule].
+1. Add your deprecation to the [schedule][deprecation-schedule] in a new row in the appropriate section.
 2. Document somewhere why the deprecation was made and steps for migrating off if it. You can either create a wiki page or if there is existing documentation, submit a PR to update for the relevant release. Link to it on the schedule under the `Change` column.
 2. Mark appropriate status (`“Planned Deprecation”`, `“Planned Removal”`, etc.) for the releases that you are targeting. In general, you should be marking the release target **Mainline** as `“Planned Deprecation”` and **Future** as `“Planned Removal”`.		
 3. Land your change to annotate the deprecated method and/or introduce a deprecation warning. Update the schedule from “Planned Deprecation” to “Deprecated”.		
