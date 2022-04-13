@@ -17,14 +17,6 @@
 - [Continuous Testing](Tests#continuous-testing)
 
 [**Releases**](Releases)
-- [Schedule](Release-Schedule)
-- [Deprecation Schedule](Deprecations)
-- [Process](Release-Process)
-- [Release Roles and Responsibilities](Release-Roles-and-Responsibilities)
-- [Testing](Release-Testing)
-- [How to Update Upgrade Helper](Updating-upgrade-helper)
-- [FAQ](Release-FAQ)
-- [Dependencies](Release-Dependencies)
 
 **More Resources**
 - [Contributor Guide](https://github.com/facebook/react-native/blob/master/CONTRIBUTING.md) ↗
