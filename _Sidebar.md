@@ -1,29 +1,29 @@
 - [Website](https://reactnative.dev) ↗
-- [Changelog](Changelog)
+- [Changelog](https://github.com/facebook/react-native/blob/main/CHANGELOG.md)
 - [Roadmap](Roadmap)
 
 **How to Contribute**
-- [How to File an Issue](How-to-File-an-Issue)
-- [Triaging GitHub Issues](Triaging-GitHub-Issues)
-- [How to Label an Issue](How-to-Label-an-Issue)
-- [Managing Pull Requests](Managing-Pull-Requests)
-- [How to Contribute Code](How-to-Contribute-Code)
-- [How to Open a Pull Request](How-to-Open-a-Pull-Request)
-- [How to Build from Source](Building-from-source)
+- [How to File an Issue](https://reactnative.dev/contributing/how-to-file-an-issue) ↗
+- [Triaging GitHub Issues](https://reactnative.dev/contributing/triaging-github-issues) ↗
+- [How to Label an Issue](https://reactnative.dev/contributing/labeling-github-issues) ↗
+- [Managing Pull Requests](https://reactnative.dev/contributing/managing-pull-requests) ↗
+- [How to Contribute Code](https://reactnative.dev/contributing/how-to-contribute-code) ↗
+- [How to Open a Pull Request](https://reactnative.dev/contributing/how-to-open-a-pull-request) ↗
+- [How to Build from Source](https://reactnative.dev/contributing/how-to-build-from-source) ↗
 
 **Tests**
-- [How to Run Tests](Tests#running-tests)
-- [How to Write Tests](Tests#writing-tests)
-- [Continuous Testing](Tests#continuous-testing)
+- [How to Run Tests](https://reactnative.dev/contributing/how-to-run-and-write-tests#running-tests) ↗
+- [How to Write Tests](https://reactnative.dev/contributing/how-to-run-and-write-tests#writing-tests) ↗
+- [Continuous Testing](https://reactnative.dev/contributing/how-to-run-and-write-tests#continuous-testing) ↗
 
-[**Releases**](Releases)
+[**Release guides**](https://reactnative.dev/contributing/release-roles-responsibilities) ↗
 
 **More Resources**
-- [Contributor Guide](https://github.com/facebook/react-native/blob/master/CONTRIBUTING.md) ↗
+- [Contributor Guide](https://reactnative.dev/contributing/overview) ↗
 - [Code of Conduct](https://code.fb.com/codeofconduct/) ↗
-- [Contributor License Agreement](Contributor-License-Agreement)
+- [Contributor License Agreement](https://reactnative.dev/contributing/contribution-license-agreement) ↗
 - [Discussions and Proposals](https://github.com/react-native-community/discussions-and-proposals) ↗
-- [Bots Reference](Bots)
+- [Bots Reference](https://reactnative.dev/contributing/bots-reference) ↗
 
 **Documentation**
 - [Introduction](https://reactnative.dev/docs/getting-started) ↗
