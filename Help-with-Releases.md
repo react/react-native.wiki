@@ -1,1 +1,1 @@
-To be filled out 
+To learn more about Release Processes and how you can help with Releases check out the [Release Guides](https://github.com/reactwg/react-native-releases/discussions/11) in the Contributing section of the website.
