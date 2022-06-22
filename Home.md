@@ -1,3 +1,7 @@
-Welcome to the React Native wiki for contributors. If you are interested in contributing to React Native, [start with the Contributor's Guide](https://github.com/facebook/react-native/blob/master/CONTRIBUTING.md), then come back here and explore the articles in the sidebar.
+Welcome to the React Native wiki for contributors. Thank you for your interest in contributing to React Native!
 
-If you are looking for more information on using React Native, you may visit our web site at https://reactnative.dev/.
+From commenting on and triaging issues, to reviewing and sending Pull Requests, all contributions are welcome.
+We aim to build a vibrant and inclusive [ecosystem of partners, core contributors, and community](ECOSYSTEM.md) that goes beyond the main React Native GitHub repository.
+
+To learn more about how to contribute check out the Contributing section on the React Native website:
+* https://reactnative.dev/contributing/overview
