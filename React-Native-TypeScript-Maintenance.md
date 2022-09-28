@@ -12,7 +12,7 @@ To mitigate in this interim, the React Native team is adding Flow declarations a
 
 As part of this you'll see the following nomenclature:
 * `<FILENAME>.flow.js` - These are files that only contain types and no JS implementation
-* `<FILENAME>.js.flow` - These are Flow declarations that shadow the JS implementation of `FILENAME` and defines the types of the module. 
+* `<FILENAME>.js.flow` - These are [Flow declarations](https://flow.org/en/docs/declarations/) that shadow the JS implementation of `FILENAME` and defines the types of the module. 
 
 ## FAQ 
 ### Why the two formats `*.flow.js` and `*.js.flow`?
