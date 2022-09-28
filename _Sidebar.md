@@ -1,7 +1,7 @@
 - [Website](https://reactnative.dev) ↗
 - [Changelog](https://github.com/facebook/react-native/blob/main/CHANGELOG.md)
 - [Roadmap](Roadmap)
-- [Types]()
+- [Types](React-Native-TypeScript-Maintenance)
 
 **How to Contribute**
 - [How to File an Issue](https://reactnative.dev/contributing/how-to-file-an-issue) ↗
