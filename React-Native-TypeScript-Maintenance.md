@@ -14,6 +14,25 @@ As part of this you'll see the following nomenclature:
 * `<FILENAME>.flow.js` - These are files that only contain types and no JS implementation
 * `<FILENAME>.js.flow` - These are [Flow declarations](https://flow.org/en/docs/declarations/) that shadow the JS implementation of `FILENAME` and defines the types of the module. 
 
+## Creating Flow Declaration for React Native
+
+Please add the following docblock to any added `js.flow` files:
+```
+/**
+ * This is a Flow declaration file and defines the types for <YOUR_FILENAME>.*.js
+ * See https://github.com/facebook/react-native/wiki/React-Native-TypeScript-Maintenance
+ * for more details
+ */
+```
+and for `flow.js` files:
+```
+/**
+ * This is .flow.js file and should only export Flow types
+ * See https://github.com/facebook/react-native/wiki/React-Native-TypeScript-Maintenance
+ * for more details
+ */
+```
+
 ## FAQ 
 ### Why the two formats `*.flow.js` and `*.js.flow`?
 * `FILENAME.js.flow` is specifically a Flow declaration and refer to this file as the types for `FILENAME.js`. [Learn more here](https://flow.org/en/docs/declarations/). These files are not included in our npm package.
