@@ -17,7 +17,9 @@
 - [How to Write Tests](https://reactnative.dev/contributing/how-to-run-and-write-tests#writing-tests) ↗
 - [Continuous Testing](https://reactnative.dev/contributing/how-to-run-and-write-tests#continuous-testing) ↗
 
-[**Release guides**](https://reactnative.dev/contributing/release-roles-responsibilities) ↗
+**Releases**
+- [Release guides](https://reactnative.dev/contributing/release-roles-responsibilities) ↗
+- [Release support policy](https://github.com/reactwg/react-native-releases#releases-support-policy) ↗
 
 **More Resources**
 - [Contributor Guide](https://reactnative.dev/contributing/overview) ↗
