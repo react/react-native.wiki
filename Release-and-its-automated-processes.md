@@ -1,7 +1,7 @@
 This page contains relevant information about automated processes / utilities that can be used in a release cycle.
 
 ## Publishing an updated package
-We have a [CircleCI workflow](https://github.com/facebook/react-native/blob/292268ea3fa429cd1a1245b6239e0a85b59da02a/.circleci/config.yml#L1801-L1804), which runs **only on main branch**. The essence of the workflow is the following:
+We have a [CircleCI workflow](https://github.com/facebook/react-native/blob/292268ea3fa429cd1a1245b6239e0a85b59da02a/.circleci/config.yml#L1801-L1804), which runs **only on main or stable-* branches**. The essence of the workflow is the following:
 ```
 for each package:
     if last commit contains version change:
