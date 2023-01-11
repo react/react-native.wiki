@@ -72,6 +72,6 @@ Usually, if this script is executed on `main` branch, a pull request with the ch
 
 ## Q&A
 #### Why there are two different scripts to update versions everywhere?
-For `*-stable` branches, there are no yarn workspaces and all packages are specified as direct dependencies, so for instance, if we update `@react-native/assets-registry` to the next version, we won't be able to run yarn for react-native root package, because updated version is not yet published to npm. This is caused by the nature of the repository and the code structure, which is currently getting reworked as per (this RFC)[https://github.com/react-native-community/discussions-and-proposals/pull/480).
+For `*-stable` branches, there are no yarn workspaces and all packages are specified as direct dependencies, so for instance, if we update `@react-native/assets-registry` to the next version, we won't be able to run yarn for react-native root package, because updated version is not yet published to npm. This is caused by the nature of the repository and the code structure, which is currently getting reworked as per [this RFC](https://github.com/react-native-community/discussions-and-proposals/pull/480).
 
 To avoid this, we first need publish new versions and then update them in consumer packages.
