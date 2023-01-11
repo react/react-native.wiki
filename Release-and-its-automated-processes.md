@@ -2,10 +2,11 @@ This page contains relevant information about automated processes / utilities th
 
 ## Finding all packages that have unpublished changes
 #### Use case
-You want to identify each package with unpublished (on npm) changes and update its version. This can be used in release cycle if you have merged some fixes to `*-stable` branch.
+1. You want to identify each package with unpublished (on npm) changes and update its version. This can be used in release cycle if you have merged some fixes to `*-stable` branch.
+2. You want to force-bump each public package to the next minor version. This happens usually before release branch cutoff. In this case, please specify `release-branch-cutoff` argument before executing the script.
 
 #### How to execute
-`npm run bump-all-updated-packages`
+`npm run bump-all-updated-packages` or `npm run bump-all-updated-packages -- --release-branch-cutoff`
 
 #### Pseudocode
 ```
@@ -13,6 +14,10 @@ check that no git changes are present
 
 for each package:
     if package is private -> skip
+
+    if release-branch-cutoff argument is provided:
+        bump package version to the next minor
+        return
 
     grep id of the last commit that changed package
     grep id of the last commit that changed version of the package
