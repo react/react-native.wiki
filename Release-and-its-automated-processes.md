@@ -6,7 +6,7 @@ This page contains relevant information about automated processes / utilities th
 2. You want to force-bump each public package to the next minor version. This happens usually before release branch cutoff. In this case, please specify `release-branch-cutoff` argument before executing the script.
 
 #### How to execute
-`npm run bump-all-updated-packages` or `npm run bump-all-updated-packages -- --release-branch-cutoff`
+`npm run bump-all-updated-packages` or `npm run bump-all-updated-packages --release-branch-cutoff`
 
 #### Pseudocode
 ```
