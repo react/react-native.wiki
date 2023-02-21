@@ -29,7 +29,7 @@ commit changes if required
 ```
 
 ### Notes
-At the final step you will be asked if you want to commit all these changes. Always select `Yes` if you want these packages to be published then on CircleCI, because the workflow that does this [will check that commit has a specific message](https://github.com/facebook/react-native/wiki/Release-and-its-automated-processes#notes-1).
+At the final step you will be asked if you want to commit all these changes. Always select `Yes` if you want these packages to be published then on CircleCI, because the workflow that does this [will check that commit has a tag inside its message](https://github.com/facebook/react-native/wiki/Release-and-its-automated-processes#notes-1).
 
 ## Publishing an updated package to npm
 We have a [CircleCI workflow](https://github.com/facebook/react-native/blob/292268ea3fa429cd1a1245b6239e0a85b59da02a/.circleci/config.yml#L1801-L1804), which runs **only on main or stable-\* branches**. 
@@ -43,7 +43,7 @@ for each package:
 ```
 
 #### Notes
-This workflow explicitly checks that commit has a specific message. This is used to prevent accidental publishes. To create such specific commit you should use [script from above](https://github.com/facebook/react-native/wiki/Release-and-its-automated-processes#finding-all-packages-that-have-unpublished-changes).
+This workflow explicitly checks that commit has a specific [tag](https://github.com/facebook/react-native/blob/main/scripts/monorepo/constants.js#L11) inside its message. This is used to prevent accidental publishes. To create such specific commit you should use [script from above](https://github.com/facebook/react-native/wiki/Release-and-its-automated-processes#finding-all-packages-that-have-unpublished-changes).
 
 If you want to bump package version and publish it to npm registry, your version change should be exactly in the last commit. This is because of two things:
 1. If multiple commits are merged to `main` branch at the same time, CircleCI will execute workflows only once on top of the latest commit.
