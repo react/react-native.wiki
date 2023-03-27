@@ -25,11 +25,14 @@ for each package:
     if these ids are different:
         bump package version (minor or patch)
 
+align packages versions across whole monorepo
 commit changes if required
 ```
 
 ### Notes
-At the final step you will be asked if you want to commit all these changes. Always select `Yes` if you want these packages to be published then on CircleCI, because the workflow that does this [will check that commit has a tag inside its message](https://github.com/facebook/react-native/wiki/Release-and-its-automated-processes#notes-1).
+At the final step you will be asked if you want to commit all these changes. Always confirm committing if you want these packages to be published then on CircleCI, because the workflow that does this [will check that commit has a tag inside its message](https://github.com/facebook/react-native/wiki/Release-and-its-automated-processes#notes-1).
+
+Updated versions will also be updated in packages consumers. This means if `@react-native/x` has `@react-native/y` as a dependency and we bump version of `@react-native/y`, then `@react-native/x` will have updated version of `@react-native/y` specified.
 
 ## Publishing an updated package to npm
 We have a [CircleCI workflow](https://github.com/facebook/react-native/blob/292268ea3fa429cd1a1245b6239e0a85b59da02a/.circleci/config.yml#L1801-L1804), which runs **only on main or stable-\* branches**. 
@@ -53,8 +56,11 @@ Example script output, where no package versions were changed:
 <img width="800" alt="Screenshot 2023-01-03 at 12 21 01" src="https://user-images.githubusercontent.com/28902667/210362611-97530b4d-0405-499c-9a3c-5542e069e929.png">
 
 ## Align package versions across monorepo
+>Side note: We do not anticipate that this script might be useful in future. With current monorepo setup, all packages versions should be updated and aligned by using `bump-all-updated-packages` script, both in `main` and `*-stable` branches.
+
 #### Use case
-You (or someone from release cycle team) have recently used a script to bump versions of updated packages and now these versions are available on npm. You want to align these versions across every package inside monorepo including `repo-config` and `template`.
+You (or someone from release cycle team) want to verify that the latest versions of @react-native/* packages are specified across monorepo, including `template`.
+
 
 #### How to execute
 `npm run align-package-versions`
@@ -67,16 +73,4 @@ for each package x:
    for each package y:
        if y has x as dependency:
            validate that y uses the latest version of x
-
-if some changes were made:
-   run yarn
 ```
-
-#### Notes
-Usually, if this script is executed on `main` branch, a pull request with the changes should be imported by an engineer from Meta to update yarn lockfiles. This is only if you merging these changes to `main` branch.
-
-## Q&A
-#### Why there are two different scripts to update versions everywhere?
-For `*-stable` branches, there are no yarn workspaces and all packages are specified as direct dependencies, so for instance, if we update `@react-native/assets-registry` to the next version, we won't be able to run yarn for react-native root package, because updated version is not yet published to npm. This is caused by the nature of the repository and the code structure, which is currently getting reworked as per [this RFC](https://github.com/react-native-community/discussions-and-proposals/pull/480).
-
-To avoid this, we first need publish new versions and then update them in consumer packages.
